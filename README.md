@@ -2,10 +2,16 @@
 
 [![hexlet-check](https://github.com/MrNik24/java-project-61/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/MrNik24/java-project-61/actions)
 
-Погрузитесь в экосистему Java, научитесь настраивать рабочее окружение. Подружитесь с Spotless (линтером и форматтером кода) и фреймворком для автоматизации сборки проектов Gradle. Поймёте, чем git отличается от GitHub, поработаете с внешними репозиториями. Получите опыт построения архитектуры полноценного приложения и написания чистого кода.
+Игры разума — учебный проект на Java, представляющий собой набор небольших консольных игр. Игроку предлагается ответить на вопросы, решить математические задачи и проверить свои знания.
 
-Учебный проект Хекслета: https://ru.hexlet.io/programs/java
-Как это должно работать: https://asciinema.org/a/gNnJBjpEYJublKT1LuzK4Ep9h
+### Доступные игры
+
+- Greet – приветствие игрока.
+- Even – определить, является ли число чётным.
+- Calc – решить математический пример.
+- GCD – найти наибольший общий делитель двух чисел.
+- Progression – найти пропущенное число в арифметической прогрессии.
+- Prime – определить, является ли число простым.
 
 ## Стек
 
@@ -13,16 +19,28 @@
 
 ## Установка
 
-<!-- Опишите установку: клонирование, зависимости, переменные окружения -->
-
+Клонируйте репозиторий:
 ```bash
 git clone https://github.com/MrNik24/java-project-61.git
-cd java-project-61
+cd java-project-61/app
 ```
-
+Соберите проект:
+```bash
+./gradlew build
+```
+Установите приложение и запустите его:
+```bash
+./gradlew installDist
+make run-dist
+```
 ## Использование
-
-<!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
+Примеры работы каждой игры:
+1. [Общий пример работы](https://asciinema.org/a/gNnJBjpEYJublKT1LuzK4Ep9h)
+2. [Greet + Even](https://asciinema.org/a/b6ED1kR1auxsESX6)
+3. [Calc](https://asciinema.org/a/bu4Fg65Ng1IleoYF)
+4. [GCD](https://asciinema.org/a/QZpVkyxTtxP2b6BO)
+5. [Progression](https://asciinema.org/a/hPACXco26A0I5d4b)
+6. [Prime](https://asciinema.org/a/uGeqibFMUEr7KuFM)
 
 ---
 
