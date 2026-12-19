@@ -1,5 +1,10 @@
 package hexlet.code;
 
+import hexlet.code.games.Calc;
+import hexlet.code.games.Even;
+import hexlet.code.games.Gcd;
+import hexlet.code.games.Prime;
+import hexlet.code.games.Progression;
 import java.util.Scanner;
 
 public class App {
@@ -26,23 +31,23 @@ public class App {
                 break;
 
             case "2":
-                Engine.play("even", scanner);
+                Even.play(scanner);
                 break;
 
             case "3":
-                Engine.play("calc", scanner);
+                Calc.play(scanner);
                 break;
 
             case "4":
-                Engine.play("gcd", scanner);
+                Gcd.play(scanner);
                 break;
 
             case "5":
-                Engine.play("progression", scanner);
+                Progression.play(scanner);
                 break;
 
             case "6":
-                Engine.play("prime", scanner);
+                Prime.play(scanner);
                 break;
 
             case "0":
