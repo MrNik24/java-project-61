@@ -24,13 +24,12 @@
 git clone https://github.com/MrNik24/java-project-61.git
 cd java-project-61/app
 ```
-Соберите проект:
+Установите приложение:
 ```bash
-./gradlew build
+make install
 ```
-Установите приложение и запустите его:
+Запустите приложение:
 ```bash
-./gradlew installDist
 make run-dist
 ```
 ## Использование

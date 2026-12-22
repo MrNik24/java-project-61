@@ -1,7 +1,8 @@
 run-dist:
 	./build/install/app/bin/app
 
-build:
+install:
 	./gradlew build
+	./gradlew installDist
 
-.PHONY: build run-dist
+.PHONY: install run-dist
