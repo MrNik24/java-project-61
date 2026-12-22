@@ -18,22 +18,9 @@ public class Calc {
         Random random = new Random();
         int firstNumber = random.nextInt(100);
         int secondNumber = random.nextInt(100);
-        int operation = random.nextInt(3);
-        char operator;
 
-        switch (operation) {
-            case 0:
-                operator = '+';
-                break;
-
-            case 1:
-                operator = '-';
-                break;
-
-            default:
-                operator = '*';
-                break;
-        }
+        char[] operators = {'+', '-', '*'};
+        char operator = operators[random.nextInt(operators.length)];
 
         int correctAnswer = calculate(firstNumber, secondNumber, operator);
 
@@ -48,8 +35,10 @@ public class Calc {
                 return firstNumber + secondNumber;
             case '-':
                 return firstNumber - secondNumber;
-            default:
+            case '*':
                 return firstNumber * secondNumber;
+            default:
+                throw new RuntimeException("Unknown operator " + operator);
         }
     }
 }

@@ -21,32 +21,21 @@ public class Progression {
         int step = random.nextInt(10) + 1;
         int hiddenIndex = random.nextInt(length);
 
-        int[] progression = generateProgression(length, start, step);
+        String[] progression = generateProgression(length, start, step);
 
-        StringBuilder question = new StringBuilder();
-        String answer = "";
+        String answer = progression[hiddenIndex];
+        progression[hiddenIndex] = "..";
 
-        for (int i = 0; i < length; i++) {
-            if (i == hiddenIndex) {
-                question.append("..");
-                answer = String.valueOf(progression[i]);
-            } else {
-                question.append(progression[i]);
-            }
+        String question = String.join(" ", progression);
 
-            if (i < length - 1) {
-                question.append(" ");
-            }
-        }
-
-        return new String[] {question.toString(), answer};
+        return new String[] {question, answer};
     }
 
-    private static int[] generateProgression(int length, int start, int step) {
-        int[] progression = new int[length];
+    private static String[] generateProgression(int length, int start, int step) {
+        String[] progression = new String[length];
 
         for (var i = 0; i < length; i++) {
-            progression[i] = start + i * step;
+            progression[i] = String.valueOf(start + i * step);
         }
 
         return progression;
