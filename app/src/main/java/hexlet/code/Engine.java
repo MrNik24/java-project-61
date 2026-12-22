@@ -4,11 +4,16 @@ import java.util.Scanner;
 
 public class Engine {
     public static final int ROUNDS = 3;
+    private static final Scanner SCANNER = new Scanner(System.in);
 
-    public static void play(String rules, String[][] rounds, Scanner scanner) {
+    public static String readUserInput() {
+        return SCANNER.next();
+    }
+
+    public static void play(String rules, String[][] rounds) {
         System.out.println("Welcome to the Brain Games!");
         System.out.println("May I have your name?");
-        String userName = scanner.next();
+        String userName = readUserInput();
         System.out.println("Hello, " + userName + "!");
 
         System.out.println(rules);
@@ -19,7 +24,7 @@ public class Engine {
 
             System.out.println("Question: " + question);
             System.out.print("Your answer: ");
-            String userAnswer = scanner.next();
+            String userAnswer = readUserInput();
 
             if (userAnswer.equals(correctAnswer)) {
                 System.out.println("Correct!");

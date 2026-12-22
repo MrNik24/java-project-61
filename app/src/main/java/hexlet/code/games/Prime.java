@@ -2,18 +2,16 @@ package hexlet.code.games;
 
 import hexlet.code.Engine;
 import java.util.Random;
-import java.util.Scanner;
 
 public class Prime {
-    public static void play(Scanner scanner) {
+    public static void play() {
         String[][] rounds = new String[Engine.ROUNDS][2];
 
         for (int i = 0; i < Engine.ROUNDS; i++) {
             rounds[i] = getQuestionAndAnswer();
         }
 
-        Engine.play(
-                "Answer 'yes' if given number is prime. Otherwise answer 'no'.", rounds, scanner);
+        Engine.play("Answer 'yes' if given number is prime. Otherwise answer 'no'.", rounds);
     }
 
     public static String[] getQuestionAndAnswer() {

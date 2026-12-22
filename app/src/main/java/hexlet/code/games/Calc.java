@@ -2,17 +2,16 @@ package hexlet.code.games;
 
 import hexlet.code.Engine;
 import java.util.Random;
-import java.util.Scanner;
 
 public class Calc {
-    public static void play(Scanner scanner) {
+    public static void play() {
         String[][] rounds = new String[Engine.ROUNDS][2];
 
         for (var i = 0; i < Engine.ROUNDS; i++) {
             rounds[i] = getQuestionAndAnswer();
         }
 
-        Engine.play("What is the result of the expression?", rounds, scanner);
+        Engine.play("What is the result of the expression?", rounds);
     }
 
     public static String[] getQuestionAndAnswer() {

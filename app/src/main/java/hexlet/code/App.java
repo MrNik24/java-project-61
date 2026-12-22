@@ -5,11 +5,9 @@ import hexlet.code.games.Even;
 import hexlet.code.games.Gcd;
 import hexlet.code.games.Prime;
 import hexlet.code.games.Progression;
-import java.util.Scanner;
 
 public class App {
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
         System.out.println("Please enter the game number and press Enter.");
         System.out.println("1 - Greet");
         System.out.println("2 - Even");
@@ -20,41 +18,41 @@ public class App {
         System.out.println("0 - Exit");
         System.out.print("Your choice: ");
 
-        String choice = scanner.next();
+        String choice = Engine.readUserInput();
 
         switch (choice) {
             case "1":
                 System.out.println("Welcome to the Brain Games!");
                 System.out.println("May I have your name?");
-                String userName = scanner.next();
+                String userName = Engine.readUserInput();
                 System.out.println("Hello, " + userName + "!");
                 break;
 
             case "2":
-                Even.play(scanner);
+                Even.play();
                 break;
 
             case "3":
-                Calc.play(scanner);
+                Calc.play();
                 break;
 
             case "4":
-                Gcd.play(scanner);
+                Gcd.play();
                 break;
 
             case "5":
-                Progression.play(scanner);
+                Progression.play();
                 break;
 
             case "6":
-                Prime.play(scanner);
+                Prime.play();
                 break;
 
             case "0":
                 break;
 
             default:
-                System.out.println("Unknown game number!");
+                System.out.println("Unknown game number: " + choice);
         }
     }
 }

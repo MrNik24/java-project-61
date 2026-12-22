@@ -2,17 +2,16 @@ package hexlet.code.games;
 
 import hexlet.code.Engine;
 import java.util.Random;
-import java.util.Scanner;
 
 public class Progression {
-    public static void play(Scanner scanner) {
+    public static void play() {
         String[][] rounds = new String[Engine.ROUNDS][2];
 
         for (var i = 0; i < Engine.ROUNDS; i++) {
             rounds[i] = getQuestionAndAnswer();
         }
 
-        Engine.play("What number is missing in the progression?", rounds, scanner);
+        Engine.play("What number is missing in the progression?", rounds);
     }
 
     public static String[] getQuestionAndAnswer() {
